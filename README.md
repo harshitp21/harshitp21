@@ -3,7 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:harshit.pandey.officials21@gmail.com"><img src="https://img.shields.io/badge/Email-harshit.pandey.officials21%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Harshit Pandey" /></a>
+  <a href="mailto:iharshit_p21@gmail.com"><img src="https://img.shields.io/badge/Email-iharshit__p21%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Harshit Pandey" /></a>
+  <a href="https://www.linkedin.com/in/harshit-pandey-1b95a0320"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/harshit_p21/"><img src="https://img.shields.io/badge/LeetCode-harshit__p21-FFA116?style=for-the-badge&logo=leetcode&logoColor=151515" alt="LeetCode" /></a>
   <a href="https://github.com/harshitp21?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" /></a>
 </p>
 
@@ -11,10 +13,10 @@
 
 ### About Me
 
-I am a third-year Computer Science & Engineering student at **VIT Vellore**, focused on building full-stack web applications, reliable backend systems, and applied AI/ML tools. Across coursework and personal projects, I work primarily with **C++**, **Python**, **JavaScript/TypeScript**, **React**, **Node.js**, **MySQL**, and **MongoDB**, while sharpening my **Data Structures & Algorithms** fundamentals.
+I'm a third-year **Computer Science & Engineering student at VIT Vellore**, interested in building practical software solutions and exploring technologies across full-stack development, backend engineering, and Artificial Intelligence & Machine Learning. I enjoy turning ideas into functional applications while strengthening my programming fundamentals and problem-solving abilities. My current technical experience includes **C++, Python, Java, JavaScript, React.js, Node.js, Express.js, MySQL, and MongoDB**.
 
-- **Currently learning:** Backend reliability patterns, LangChain-based document retrieval, and systems programming in C++ and Python.
-- **Interests:** Software Development · Full-Stack & Backend Engineering · AI/ML · Data Structures & Algorithms.
+- **Currently exploring:** AI/ML, LLM application development with LangChain, and system design fundamentals (LLD).
+- **Technical interests:** Software Engineering · Full-Stack Development · Backend Engineering · AI/ML · Data Structures & Algorithms.
 
 ---
 
@@ -38,13 +40,21 @@ I am a third-year Computer Science & Engineering student at **VIT Vellore**, foc
   <img src="https://skillicons.dev/icons?i=cpp,py,java,js,html,css,react,nodejs,express" alt="Languages and Web Frameworks" />
 </p>
 
-**Databases, AI/ML & Tools**
+**Databases & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,opencv,sklearn,git,github,vscode,postman" alt="Databases, AI/ML and Developer Tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,postman" alt="Databases and Developer Tools" />
 </p>
 
-`AI/ML Ecosystem:` NumPy · Pandas · Scikit-learn · OpenCV · LangChain
+**AI/ML Ecosystem**
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+</p>
 
 ---
 
