@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&text=Harshit%20Pandey&fontSize=44&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI/ML%20Enthusiast&descSize=16&descAlignY=62&fontColor=ffffff&color=0:0F172A,50:1E293B,100:312E81" alt="Harshit Pandey Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&text=Harshit%20Pandey&fontSize=44&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend-%20Developer%20%7C%20AI/ML%20Enthusiast&descSize=16&descAlignY=62&fontColor=ffffff&color=0:0F172A,50:1E293B,100:312E81" alt="Harshit Pandey Header" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 I'm a third-year **Computer Science & Engineering student at VIT Vellore**, interested in building practical software solutions and exploring technologies across full-stack development, backend engineering, and Artificial Intelligence & Machine Learning. I enjoy turning ideas into functional applications while strengthening my programming fundamentals and problem-solving abilities. My current technical experience includes **C++, Python, Java, JavaScript, React.js, Node.js, Express.js, MySQL, and MongoDB**.
 
-- **Currently exploring:** AI/ML, LLM application development with LangChain, and system design fundamentals (LLD).
+- **Currently exploring:** AI/ML, LLM application development with LangChain, and System Design Fundamentals (LLD).
 - **Technical interests:** Software Engineering · Full-Stack Development · Backend Engineering · AI/ML · Data Structures & Algorithms.
 
 ---
