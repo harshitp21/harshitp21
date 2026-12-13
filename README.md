@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&text=Harshit%20Pandey&fontSize=44&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend-%20Developer%20%7C%20AI/ML%20Enthusiast&descSize=16&descAlignY=62&fontColor=ffffff&color=0:0F172A,50:1E293B,100:312E81" alt="Harshit Pandey Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&text=Harshit%20Pandey&fontSize=44&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer%20%7C%20AI/ML%20Enthusiast&descSize=16&descAlignY=62&fontColor=ffffff&color=0:0F172A,50:1E293B,100:312E81" alt="Harshit Pandey Header" />
 </p>
 
 <p align="center">
