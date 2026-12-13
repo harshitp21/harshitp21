@@ -31,13 +31,7 @@ I'm a third-year **Computer Science & Engineering student at VIT Vellore**, inte
 | **[Airbnb Full-Stack](https://github.com/harshitp21/airbnb)** | Property booking platform with JWT auth, host dashboard, listing/reservation APIs, and a companion Streamlit API client. | React, Node.js, Express, MongoDB, Streamlit | [Live App](https://airbnb-tau-vert.vercel.app) · [Code](https://github.com/harshitp21/airbnb) |
 | **[Framewise AI](https://github.com/harshitp21/Movie-Recommendation-System-using-Graph-Based-NoSQL-Database)** | Hybrid movie recommendation engine combining SVD collaborative filtering, TF-IDF content similarity, and Neo4j graph traversal with benchmark evaluation. *(Team project — AI & API modules)* | Python, Scikit-learn, NumPy, Neo4j Cypher | [Code](https://github.com/harshitp21/Movie-Recommendation-System-using-Graph-Based-NoSQL-Database) |
 
-#### Engineering Highlights — [SeatSurge](https://github.com/harshitp21/SeatSurge)
-- Built a flash-sale ticket booking backend with Redis Lua-script seat locks (all-or-nothing, **5-minute TTL**) backed by a Postgres unique constraint; k6 tests with **5,000 booking attempts** from **200 concurrent users** competing for **100 seats** produced **100 confirmed bookings** and **0 double-bookings**.
-- Found and fixed a lock-release race condition (check-then-lock window) revealed under load testing; the DB constraint caught it, and a post-lock re-check closed it.
-- Implemented idempotent checkout and an async **BullMQ** payment pipeline with exponential-backoff retries and a dead-letter queue; cut seat-map p50 latency **~38%** (**41ms → 25ms**) with Redis cache-aside.
-- Ran **3 stateless API replicas** behind **Nginx** (Docker Compose); stopping a replica mid-test caused **0 failed requests out of 8,125**.
 
----
 
 ### Technical Stack
 
