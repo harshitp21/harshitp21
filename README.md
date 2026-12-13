@@ -25,10 +25,17 @@ I'm a third-year **Computer Science & Engineering student at VIT Vellore**, inte
 | Project | What It Does | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[SecureLedger](https://github.com/harshitp21/secure-ledger)** | Personal banking ledger with a synchronous 5-rule fraud screening engine, atomic balance updates, and an auditor quarantine console. | Next.js 14, TypeScript, MongoDB, NextAuth, Zod | [Live App](https://secure-ledger-six.vercel.app) · [Code](https://github.com/harshitp21/secure-ledger) |
+| **[SeatSurge](https://github.com/harshitp21/SeatSurge)** | Flash-sale ticket booking backend handling **5,000** concurrent booking attempts (**200** VUs) for **100** seats with **0** double-bookings, **~38%** lower seat-map p50 latency (`41ms → 25ms`), and **0/8,125** failed requests under replica failover. | Node.js, Express, PostgreSQL, Redis, BullMQ, Nginx, Docker | [Code](https://github.com/harshitp21/SeatSurge) |
 | **[Online-Attendance-Pro](https://github.com/harshitp21/Online-Attendance-Pro)** | Real-time face recognition attendance system using CLAHE illumination normalization, MediaPipe detection, LBPH + HOG matching, and SQLite logging. | Python, OpenCV, MediaPipe, SQLite, Streamlit | [Code](https://github.com/harshitp21/Online-Attendance-Pro) |
 | **[ZoomClone](https://github.com/harshitp21/ZoomClone)** | Peer-to-peer WebRTC video conferencing app featuring Socket.io signaling, screen sharing, collaborative whiteboard, chat, and host controls. | React, Node.js, Express, Socket.io, WebRTC | [Code](https://github.com/harshitp21/ZoomClone) |
 | **[Airbnb Full-Stack](https://github.com/harshitp21/airbnb)** | Property booking platform with JWT auth, host dashboard, listing/reservation APIs, and a companion Streamlit API client. | React, Node.js, Express, MongoDB, Streamlit | [Live App](https://airbnb-tau-vert.vercel.app) · [Code](https://github.com/harshitp21/airbnb) |
 | **[Framewise AI](https://github.com/harshitp21/Movie-Recommendation-System-using-Graph-Based-NoSQL-Database)** | Hybrid movie recommendation engine combining SVD collaborative filtering, TF-IDF content similarity, and Neo4j graph traversal with benchmark evaluation. *(Team project — AI & API modules)* | Python, Scikit-learn, NumPy, Neo4j Cypher | [Code](https://github.com/harshitp21/Movie-Recommendation-System-using-Graph-Based-NoSQL-Database) |
+
+#### Engineering Highlights — [SeatSurge](https://github.com/harshitp21/SeatSurge)
+- Built a flash-sale ticket booking backend with Redis Lua-script seat locks (all-or-nothing, **5-minute TTL**) backed by a Postgres unique constraint; k6 tests with **5,000 booking attempts** from **200 concurrent users** competing for **100 seats** produced **100 confirmed bookings** and **0 double-bookings**.
+- Found and fixed a lock-release race condition (check-then-lock window) revealed under load testing; the DB constraint caught it, and a post-lock re-check closed it.
+- Implemented idempotent checkout and an async **BullMQ** payment pipeline with exponential-backoff retries and a dead-letter queue; cut seat-map p50 latency **~38%** (**41ms → 25ms**) with Redis cache-aside.
+- Ran **3 stateless API replicas** behind **Nginx** (Docker Compose); stopping a replica mid-test caused **0 failed requests out of 8,125**.
 
 ---
 
